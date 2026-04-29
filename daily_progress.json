@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-04-28",
+    "tasks_completed": 1,
+    "tasks_total": 0,
+    "study_hours": 1.0,
+    "productivity_score": 3,
+    "mood": "neutral",
+    "notes": "",
+    "finances_tracked": false,
+    "expenses_today": 0.0,
+    "income_today": 0.0
+  },
+  {
+    "date": "2026-04-29",
+    "tasks_completed": 0,
+    "tasks_total": 0,
+    "study_hours": 0.0,
+    "productivity_score": 0,
+    "mood": "neutral",
+    "notes": "",
+    "finances_tracked": false,
+    "expenses_today": 0.0,
+    "income_today": 0.0
+  }
+]

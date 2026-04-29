@@ -1,0 +1,41 @@
+{
+  "tasks": [],
+  "profile": {
+    "user_id": "692e948d-bf81-422a-b0be-8e3cefe5ecfb",
+    "name": "MCA Student",
+    "email": "monkgotdunk069@gmail.com",
+    "university": "graphic era deemed to be university",
+    "semester": "2",
+    "cgpa": 4.0,
+    "created_at": "2026-04-28T23:08:07.800942",
+    "profile_picture": null,
+    "bio": "artifical intellgence",
+    "phone": ""
+  },
+  "progress": [
+    {
+      "date": "2026-04-28",
+      "tasks_completed": 1,
+      "tasks_total": 0,
+      "study_hours": 1.0,
+      "productivity_score": 3,
+      "mood": "neutral",
+      "notes": "",
+      "finances_tracked": false,
+      "expenses_today": 0.0,
+      "income_today": 0.0
+    }
+  ],
+  "finance": [
+    {
+      "transaction_id": "4cbb5001-d0d7-4800-8d5c-7c6281a883e7",
+      "amount": 150.0,
+      "date": "2026-04-28",
+      "category": "Food & Dining",
+      "description": "night craving",
+      "transaction_type": "expense",
+      "timestamp": "2026-04-28T23:43:43.944158"
+    }
+  ],
+  "timestamp": "2026-04-28T23:52:08.157694"
+}

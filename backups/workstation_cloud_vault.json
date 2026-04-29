@@ -1,0 +1,37 @@
+{
+  "workspaces": [
+    {
+      "id": "2026-04-29T10:47:44.297597",
+      "name": "My Workspace",
+      "description": "Default personal workspace",
+      "icon": "\ud83c\udfe0",
+      "color": "#5e7ce0",
+      "pages": [
+        {
+          "id": "2026-04-29T10:47:44.297604",
+          "title": "Welcome",
+          "content": "# Welcome to your Workspace!\n\nStart organizing your notes, ideas, and documents here.\n\nUse the editor to create rich content pages.",
+          "created_at": "2026-04-29T10:47:44.297605",
+          "updated_at": "2026-04-29T16:37:45.135466"
+        },
+        {
+          "id": "2026-04-29T10:47:44.297608",
+          "title": "Meeting Notes",
+          "content": "## Meeting Notes\n\n- Add your meeting notes here\n- Track action items\n- Share with teammates",
+          "created_at": "2026-04-29T10:47:44.297609",
+          "updated_at": "2026-04-29T10:47:44.297610"
+        },
+        {
+          "id": "2026-04-29T16:38:26.026837",
+          "title": "new",
+          "content": "",
+          "created_at": "2026-04-29T16:38:26.026847",
+          "updated_at": "2026-04-29T16:38:40.431374"
+        }
+      ],
+      "created_at": "2026-04-29T10:47:44.297602",
+      "updated_at": "2026-04-29T10:47:44.297603"
+    }
+  ],
+  "timestamp": "2026-04-29T16:38:40.433296"
+}
